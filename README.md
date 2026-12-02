@@ -2,7 +2,7 @@
 
 # 🎮 SIGMAGENK ARENA
 
-### Party game realtime buat rame-rame. Cukup HP, nol properti, heboh maksimal.
+### Party game realtime buat rame-rame.
 
 **[▶️ Main sekarang di sigmagenk-arena.netlify.app](https://sigmagenk-arena.netlify.app)**
 
@@ -12,9 +12,9 @@
 
 ---
 
-Kumpul bareng 10–20 orang tapi bingung mau ngapain? Buka Sigmagenk Arena di laptop, semua scan QR, dan dalam 30 detik satu ruangan udah teriak-teriak rebutan jawaban.
+Kumpul bareng 10–20 orang tapi bingung mau ngapain? Buka Sigmagenk Arena.
 
-Ga perlu beli balon, spidol, atau kartu. **Modalnya cuma badan, suara, dan HP masing-masing.** HP lu jadi kartu rahasia, tombol buzzer, alat voting, timer, sekaligus papan skor, semuanya sinkron realtime.
+Ga perlu beli balon, spidol, atau kartu. **Modalnya cuma badan, suara, dan HP masing-masing.** 
 
 ## ✨ Kenapa beda
 
